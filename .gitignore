@@ -1,0 +1,14 @@
+# Временные файлы и результаты сборки Visual Studio / .NET
+.vs/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+*.cache
+*.log
+*.tmp
+*.pdb
+TestResults/
+packages/
